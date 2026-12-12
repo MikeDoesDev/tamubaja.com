@@ -192,9 +192,9 @@
   logo: /sponsors/timken.png
   url: https://www.timken.com
   show: false
-# Hidden until the team confirms the right company, website, and logo file (public/sponsors/bam-machining.png).
-- name: BAM Machining Group
-  tier: inkind
-  logo: /sponsors/bam-machining.png
-  url: https://www.google.com/search?q=BAM+Machining+Group
-  show: false
+# Baytown Ace is part of BAM Industrial Group (replaces the old "BAM Machining Group" placeholder). Diamond per business team, 2026-12-12.
+- name: Baytown Ace Industrial Services
+  tier: diamond
+  logo: /sponsors/baytown-ace.svg
+  url: https://bamindgrp.com/baytownace/
+  show: true
