@@ -27,6 +27,9 @@ export function SubteamExplorer({ subteams }: { subteams: Subteam[] }) {
     }
   };
 
+  // Once any subteam has a group photo, the rest show the team logo in that spot so the tiles line up.
+  const anyPhoto = subteams.some((subteam) => subteam.photo);
+
   return (
     <div>
       <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -44,15 +47,19 @@ export function SubteamExplorer({ subteams }: { subteams: Subteam[] }) {
                   isOpen ? "bg-maroon" : "border border-line bg-panel hover:bg-panel-2"
                 }`}
               >
-                {subteam.photo && (
-                  <span className="relative block aspect-[3/2] w-full overflow-hidden">
-                    <Image
-                      src={subteam.photo}
-                      alt=""
-                      fill
-                      sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                      className="object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transform-none"
-                    />
+                {anyPhoto && (
+                  <span className="topo-bg relative flex aspect-[3/2] w-full items-center justify-center overflow-hidden border-b border-line bg-[#101214]">
+                    {subteam.photo ? (
+                      <Image
+                        src={subteam.photo}
+                        alt=""
+                        fill
+                        sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                        className="object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transform-none"
+                      />
+                    ) : (
+                      <Image src="/images/logo-white.png" alt="" width={160} height={72} className="h-auto w-32 opacity-20" />
+                    )}
                   </span>
                 )}
                 <span className="flex w-full flex-1 flex-col items-start p-7">
