@@ -249,6 +249,8 @@ export const teamSchema = z.object({
         photo: publicPath.optional(),
         // Optional: who is in that photo, left to right.
         leftToRight: z.array(text).min(1).optional(),
+        // Optional: the back row, left to right, when the photo has two rows.
+        backRow: z.array(text).min(1).optional(),
         leads: list(z.array(memberSchema)),
         members: list(z.array(memberSchema)),
       }),

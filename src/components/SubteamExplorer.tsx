@@ -120,7 +120,13 @@ export function SubteamExplorer({ subteams }: { subteams: Subteam[] }) {
                 {subteam.details && <p className="mt-3 text-lg text-muted">{subteam.details}</p>}
                 {subteam.photo && subteam.leftToRight && (
                   <p className="mt-3 text-sm text-muted">
-                    <span className="font-semibold text-ink">In the photo, left to right:</span> {subteam.leftToRight.join(", ")}
+                    <span className="font-semibold text-ink">{subteam.backRow ? "Front row, left to right:" : "In the photo, left to right:"}</span>{" "}
+                    {subteam.leftToRight.join(", ")}
+                    {subteam.backRow && (
+                      <span className="mt-1 block">
+                        <span className="font-semibold text-ink">Back row:</span> {subteam.backRow.join(", ")}
+                      </span>
+                    )}
                   </p>
                 )}
               </div>

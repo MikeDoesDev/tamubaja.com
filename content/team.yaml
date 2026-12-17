@@ -14,6 +14,7 @@
 # subteams: each one is a tile that opens to show its leads and members.
 #   Add photo: /images/team/<subteam>.jpg (a wide group photo) to show it across the top of the tile,
 #   and leftToRight: (a list of names) to say who is in it. Names must match the roster exactly.
+#   For a photo with two rows, leftToRight: is the front row; add backRow: for the back.
 #   Members show name, major, and class year only (no subteam roles). Leads also show their role.
 #   Members only need a name; major, classYear, and photo are optional.
 #   Photos: upload a portrait JPG (4:5, like 800 x 1000, with space above the hair) to public/images/team/ and add photo: /images/team/first-last.jpg
@@ -108,6 +109,15 @@ subteams:
         classYear: "2029"
         photo: /images/team/madeline-holmes.jpg
   - name: Suspension
+    photo: /images/team/suspension-2026-27.jpg
+    leftToRight:
+      - Kevin Chen
+      - Oswaldo Alvarado
+      - Ashish Malhotra
+    backRow:
+      - Fernando Rodriguez
+      - Gavin Ordway
+      - Evan Kobes
     description: Geometry, shocks, hubs, and steering.
     details: Suspension owns everything between the frame and the dirt, from geometry and shocks to hubs and steering, so the car stays planted over rocks, logs, and jumps.
     leads:
@@ -119,9 +129,11 @@ subteams:
       - name: Fernando Rodriguez
         major: Manufacturing & Mechanical Engineering Technology
         classYear: "2028"
+        photo: /images/team/fernando-rodriguez.jpg
       - name: Evan Kobes
         major: Mechanical Engineering
         classYear: "2029"
+        photo: /images/team/evan-kobes.jpg
       - name: Pierce Bendikson
         major: Manufacturing & Mechanical Engineering Technology
         classYear: "2029"
@@ -131,18 +143,22 @@ subteams:
       - name: Ashish Malhotra
         major: Mechanical Engineering
         classYear: "2028"
+        photo: /images/team/ashish-malhotra.jpg
       - name: Oswaldo Alvarado
         major: Mechanical Engineering
         classYear: "2028"
+        photo: /images/team/oswaldo-alvarado.jpg
       - name: Lucas Poppelaars
         major: Manufacturing & Mechanical Engineering Technology
         classYear: "2028"
       - name: Gavin Ordway
         major: Mechanical Engineering
         classYear: "2029"
+        photo: /images/team/gavin-ordway.jpg
       - name: Kevin Chen
         major: Mechanical Engineering
         classYear: "2029"
+        photo: /images/team/kevin-chen.jpg
   - name: Powertrain
     description: CVT, gearbox, axles, and driveline.
     details: Powertrain gets the engine's power to the ground through the CVT, a custom gearbox, axles, and the driveline, all designed and built in house.
@@ -215,6 +231,7 @@ subteams:
       - name: Ashish Malhotra
         major: Mechanical Engineering
         classYear: "2028"
+        photo: /images/team/ashish-malhotra.jpg
       - name: Roberto De La Fuente
         major: Manufacturing & Mechanical Engineering Technology
         classYear: "2027"
