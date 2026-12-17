@@ -63,7 +63,7 @@ Use `overall: null` if there was no overall placing. Only add results the team h
 
 ## Add a recent event
 
-Edit `content/events.yaml` and add a block at the **top**. The home page shows the six newest, and every event also appears on the Car page's season timeline. An event with the same name and date as a milestone in `car.yaml` (like "External design review 2") shows its photos and post on that milestone.
+Edit `content/events.yaml` and add a block at the **top**. The home page shows the four newest, and every event also appears on the Car page's season timeline. An event with the same name and date as a milestone in `car.yaml` (like "External design review 2") shows its photos and post on that milestone.
 
 ```yaml
 - title: Visit to Brazos Christian School
@@ -75,7 +75,7 @@ Edit `content/events.yaml` and add a block at the **top**. The home page shows t
   link: https://www.instagram.com/p/XXXXXXXX/
 ```
 
-`photo`, `morePhotos` (up to 2) and `link` are optional. Add `label: Sponsor thank-you` to a sponsor post so the season timeline doesn't call it a "Team event". Upload photos to `public/images/events/` first.
+`photo`, `morePhotos` (up to 2) and `link` are optional. If one entry covers several posts, use `links:` (a list of `text` and `url`) instead of `link`. Add `label: Sponsor thank-you` to a sponsor post so the season timeline doesn't call it a "Team event". Upload photos to `public/images/events/` first.
 
 ## Update the current car or next season's milestones
 

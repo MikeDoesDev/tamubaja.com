@@ -1,29 +1,27 @@
-# Recent events: shown on the home page, newest first (the 6 most recent appear).
+# Recent events: shown on the home page, newest first (the 4 most recent appear).
 # Add new events at the top. Dates are written YYYY-MM-DD.
 #   title: what happened, in a few words
 #   description: one or two sentences
 #   photo: optional, /images/events/<file>.jpg (upload to public/images/events)
 #   morePhotos: optional, up to 2 more photos shown beside the main one
 #   link: optional, the team's Instagram post or another page about it
+#   links: optional, use instead of link when there are several posts (a list of text + url)
 #   label: optional, replaces "Team event" on the season timeline (for example: Sponsor thank-you)
-- title: Thank you, U.S. Sprocket and Gear
+- title: Thanking our sponsors
   label: Sponsor thank-you
   date: 2026-12-16
-  description: A big thank you to U.S. Sprocket and Gear for their generous sponsorship. We couldn't build this car without them!
-  photo: /images/events/sponsor-thanks-us-sprocket.jpg
-  link: https://www.instagram.com/p/DhB1OnghGeE/
-- title: Thank you, Caterpillar
-  label: Sponsor thank-you
-  date: 2026-12-16
-  description: Thank you to CAT for their generous support. Our car wouldn't be possible without their partnership!
-  photo: /images/events/sponsor-thanks-cat.jpg
-  link: https://www.instagram.com/p/DhB1FoYh5TS/
-- title: Thank you, General Motors
-  label: Sponsor thank-you
-  date: 2026-12-14
-  description: Thank you to General Motors for their support. Our car wouldn't be possible without them!
+  description: Thank you to General Motors, Caterpillar, and U.S. Sprocket and Gear for their generous support. We couldn't build this car without you!
   photo: /images/events/sponsor-thanks-gm.jpg
-  link: https://www.instagram.com/p/Dg8dZ3nBLjO/
+  morePhotos:
+    - /images/events/sponsor-thanks-cat.jpg
+    - /images/events/sponsor-thanks-us-sprocket.jpg
+  links:
+    - text: General Motors
+      url: https://www.instagram.com/p/Dg8dZ3nBLjO/
+    - text: Caterpillar
+      url: https://www.instagram.com/p/DhB1FoYh5TS/
+    - text: U.S. Sprocket and Gear
+      url: https://www.instagram.com/p/DhB1OnghGeE/
 - title: Crowdfunding hits $4,700
   date: 2026-12-12
   description: Thank you to everyone who has donated so far! There are still plenty of challenges left to unlock.

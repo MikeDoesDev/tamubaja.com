@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { InstagramIcon, LinkedInIcon } from "@/components/SocialLinks";
+import { EventLinks } from "@/components/EventLinks";
 import type { Event, Site } from "@/lib/schemas";
 
 const day = (iso: string, options: Intl.DateTimeFormatOptions) =>
@@ -59,6 +60,7 @@ export function RecentEvents({ events }: { events: Event[] }) {
                   See the post<span className="sr-only">: {event.title}</span> →
                 </a>
               )}
+              <EventLinks links={event.links} />
             </div>
             {photos.length > 0 && (
               <div className="flex gap-2 sm:col-start-2 lg:col-start-auto">

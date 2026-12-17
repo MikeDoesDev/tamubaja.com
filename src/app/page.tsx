@@ -25,7 +25,7 @@ export const metadata = pageMetadata({
 export default function HomePage() {
   const site = getSite();
   const car = getCar();
-  const events = getEvents().slice(0, 6);
+  const events = getEvents().slice(0, 4);
   const years = buildCarYears(getSeasons(), car.garage);
   const featuredCars = years
     .filter((year): year is CarYear & { photo: string } => Boolean(year.photo))

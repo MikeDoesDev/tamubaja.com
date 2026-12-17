@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { EventLinks } from "@/components/EventLinks";
 import { daysUntil, formatMilestoneDate, type Milestone } from "@/lib/milestones";
 import { buildSeasonLog, type LogEntry } from "@/lib/seasonLog";
 import type { Event } from "@/lib/schemas";
@@ -69,6 +70,7 @@ function Entry({ entry, days }: { entry: LogEntry; days: number | null }) {
               See the post<span className="sr-only">: {entry.name}</span> →
             </a>
           )}
+          <EventLinks links={entry.links} />
           {entry.sponsorNote && (
             <p className="mt-3 max-w-md rounded-lg border-l-4 border-maroon bg-maroon/25 px-3 py-2 text-xs leading-snug text-ink/90">
               <span className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-ink/70">For sponsors</span>

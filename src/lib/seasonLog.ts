@@ -11,6 +11,7 @@ export type LogEntry = {
   description?: string;
   photos: string[];
   link?: string;
+  links?: Event["links"];
   label?: string;
   sponsorNote?: string;
 };
@@ -41,6 +42,7 @@ export function buildSeasonLog(milestones: Milestone[], events: Event[], today: 
       description: match?.description,
       photos,
       link: match?.link ?? m.link,
+      links: match?.links,
       sponsorNote: m.sponsorNote,
     };
   });
@@ -58,6 +60,7 @@ export function buildSeasonLog(milestones: Milestone[], events: Event[], today: 
       description: e.description,
       photos: [e.photo, ...e.morePhotos].filter((p): p is string => Boolean(p)),
       link: e.link,
+      links: e.links,
       label: e.label,
     });
   }
