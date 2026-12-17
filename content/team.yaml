@@ -1,6 +1,7 @@
 # Team page content.
 # Only list people who are OK appearing on the public site.
-# Never add emails, phone numbers, UINs, or social handles here. The repository may be public.
+# Never add emails, phone numbers, UINs, or personal social handles here. The repository may be public.
+# LinkedIn links are fine for people who submitted theirs on the bios form (see profiles at the bottom).
 #
 # leads: the leadership cards at the top of the Team page. Example:
 #   - name: Jordan Smith
@@ -246,3 +247,215 @@ subteams:
       - name: Ivanna Rueda
         major: Mechanical Engineering
         classYear: "2029"
+# profiles: LinkedIn and career interests shown on each person's card in the student directory.
+#   From the team's bios form. Names must match the roster above exactly. Both fields are optional.
+profiles:
+  - name: Oswaldo Alvarado
+    linkedin: https://www.linkedin.com/in/oswaldo910
+    interests:
+      - "Automotive"
+      - "Aerospace"
+      - "Energy"
+  - name: Davi Araujo
+    linkedin: https://www.linkedin.com/in/davi-araujo-338a572a7
+    interests:
+      - "Oil & Gas"
+      - "Automotive"
+      - "Robotics"
+  - name: Sam Cedeno
+    linkedin: https://www.linkedin.com/in/samuelcedeno
+    interests:
+      - "Automotive & Motorsport"
+      - "Testing"
+      - "R&D"
+      - "Robotics & Automation"
+  - name: Kevin Chen
+    linkedin: https://www.linkedin.com/in/kevin-chen2
+    interests:
+      - "Aerospace"
+      - "Automotive"
+      - "Energy"
+  - name: Fabrizio Compean
+    linkedin: https://www.linkedin.com/in/fcompean1
+    interests:
+      - "Automotive"
+      - "Automation & Robotics"
+      - "Manufacturing"
+      - "Product Design"
+      - "Systems Integration"
+  - name: Keaton Dassanayake
+    linkedin: https://www.linkedin.com/in/keatondassanayake
+    interests:
+      - "Automotive"
+      - "Aerospace"
+      - "Motorsports"
+      - "Powertrain Systems"
+  - name: Josh Emmet
+    linkedin: https://www.linkedin.com/in/joshua-emmet
+    interests:
+      - "Embedded Systems"
+      - "Control Systems"
+      - "Robotics"
+      - "PCB Design"
+  - name: Dominic Ferrara
+    linkedin: https://www.linkedin.com/in/dominic-a-ferrara
+    interests:
+      - "Automotive"
+      - "Energy"
+      - "Defense"
+  - name: Joseph Harb
+    linkedin: https://www.linkedin.com/in/josephharb
+    interests:
+      - "Automotive Engineering"
+  - name: Madeline Holmes
+    linkedin: https://www.linkedin.com/in/madeline-holmes122029
+    interests:
+      - "Manufacturing & Fabrication"
+  - name: Aibel Jomon
+    linkedin: https://www.linkedin.com/in/aibel
+    interests:
+      - "Test Engineering"
+      - "Dynamics & Controls"
+      - "Hardware Integration"
+      - "Electromechanical Design"
+  - name: Hayden Kaiser
+    linkedin: https://www.linkedin.com/in/hayden-kaiser-10b0b7431
+    interests:
+      - "Automotive Engineering"
+      - "Mechatronics"
+      - "Manufacturing"
+  - name: Grant Kester
+    linkedin: https://www.linkedin.com/in/grant-kester-ag2030
+    interests:
+      - "Aerospace"
+      - "Heavy Equipment"
+      - "Automotive"
+  - name: Evan Kobes
+    linkedin: https://www.linkedin.com/in/evan-kobes
+    interests:
+      - "Automotive"
+      - "Heavy Machinery"
+      - "Test Engineering"
+      - "Design Engineering"
+  - name: Aaron Lerner
+    linkedin: https://www.linkedin.com/in/aaron-lerner
+    interests:
+      - "Automotive"
+      - "Defense"
+      - "Testing"
+      - "R&D"
+      - "Simulation"
+      - "Aerodynamics"
+      - "Structures"
+  - name: Victor (Alex) Lugo
+    linkedin: https://www.linkedin.com/in/vicalugo
+    interests:
+      - "Automotive"
+      - "Aerospace"
+      - "Additive Manufacturing"
+  - name: Ashish Malhotra
+    linkedin: https://www.linkedin.com/in/ashish-mlhtra
+    interests:
+      - "CAE Engineering"
+      - "Design"
+      - "Simulation"
+      - "Manufacturing"
+      - "Quality"
+      - "Test Cell Engineering"
+  - name: Braden Meuth
+    linkedin: https://www.linkedin.com/in/braden-meuth-3b744544a
+    interests:
+      - "Automotive Engineering"
+      - "Internal Combustion Engine Design"
+      - "High-Performance Vehicle Engineering"
+      - "Mechanical Design & Manufacturing"
+  - name: Vann Murray
+    linkedin: https://www.linkedin.com/in/vann-murray
+    interests:
+      - "Power & Energy Systems"
+      - "Circuit & Hardware Design"
+  - name: Shriyans Muthyala
+    linkedin: https://www.linkedin.com/in/shriyans-muthyala-50260b433
+    interests:
+      - "Statistics"
+      - "Photography"
+      - "Videography"
+      - "Media Management"
+      - "Social Media Management"
+  - name: Shiv Nair
+    linkedin: https://www.linkedin.com/in/sivadath-rajeevnair
+    interests:
+      - "Embedded Systems"
+      - "Control Systems & Automation"
+  - name: Gavin Ordway
+    linkedin: https://www.linkedin.com/in/gavinordway
+    interests:
+      - "Defense"
+      - "Automotive"
+      - "Automation"
+      - "Semiconductor Manufacturing"
+  - name: Prat Prakash
+    linkedin: https://www.linkedin.com/in/pratprakash
+    interests:
+      - "Structural Engineering"
+      - "Controls Engineering"
+      - "Dynamics Modeling"
+  - name: Adam Rahrich
+    linkedin: https://www.linkedin.com/in/adam-rahrich-961028308
+    interests:
+      - "Space Industry"
+      - "Propulsion"
+      - "Testing"
+      - "AI&T"
+      - "Structures Engineering"
+  - name: Angelo Reyes
+    linkedin: https://www.linkedin.com/in/angelo-reyes-08a8ba243
+    interests:
+      - "Avionics"
+      - "GNC"
+      - "Embedded Systems"
+  - name: Fernando Rodriguez
+    linkedin: https://www.linkedin.com/in/fernarod05
+    interests:
+      - "Motorsports"
+      - "Engineering Design"
+      - "Hands-On Problem Solving"
+  - name: Antonio Contreras Ruelas
+    linkedin: https://www.linkedin.com/in/antoniocontrerasruelas
+    interests:
+      - "Manufacturing Engineering"
+      - "EPC"
+  - name: Owen Smith
+    linkedin: https://www.linkedin.com/in/owen-smith-55182b3b3
+    interests:
+      - "Mechanical Design & Product Development"
+      - "Aerospace & Defense"
+      - "Research, Development & Testing"
+  - name: Grant Smith
+    linkedin: https://www.linkedin.com/in/grant-smith-0647a4397
+    interests:
+      - "Finance"
+  - name: Evan Snell
+    linkedin: https://www.linkedin.com/in/evan-snell
+    interests:
+      - "Automotive & Motorsports"
+      - "Mechanical Design & Prototyping"
+      - "Defense"
+      - "Aerospace"
+      - "Project Management"
+      - "Thermal & Fluid Systems"
+  - name: Kyle Stanislaus
+    linkedin: https://www.linkedin.com/in/kylestanislaus
+  - name: Garrett Sugg
+    linkedin: https://www.linkedin.com/in/garrettsugg633
+    interests:
+      - "Automotive & Aviation Electronics"
+      - "Electromechanical Design"
+      - "Test Engineering"
+  - name: Cole Swank
+    linkedin: https://www.linkedin.com/in/coleswank
+    interests:
+      - "Sales Engineering"
+      - "Renewable Energy & Energy Systems"
+      - "Technical Program Management"
+      - "Robotics & Automation"

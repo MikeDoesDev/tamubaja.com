@@ -8,6 +8,8 @@ export interface DirectoryPerson {
   /** Leadership titles, e.g. "Chief Engineer" or "Chassis Lead". */
   titles: string[];
   subteams: string[];
+  linkedin?: string;
+  interests: string[];
 }
 
 /** One entry per person across leadership and every subteam, sorted alphabetically by last name (then first name). */
@@ -17,7 +19,7 @@ export function buildDirectory(team: Team): DirectoryPerson[] {
     person: { name: string; major?: string; classYear?: string; photo?: string },
     extra: { title?: string; subteam?: string },
   ) => {
-    const entry = people.get(person.name) ?? { name: person.name, titles: [], subteams: [] };
+    const entry = people.get(person.name) ?? { name: person.name, titles: [], subteams: [], interests: [] };
     entry.major ??= person.major;
     entry.classYear ??= person.classYear;
     entry.photo ??= person.photo;
@@ -30,6 +32,13 @@ export function buildDirectory(team: Team): DirectoryPerson[] {
   for (const subteam of team.subteams) {
     for (const lead of subteam.leads) upsert(lead, { title: lead.role, subteam: subteam.name });
     for (const member of subteam.members) upsert(member, { subteam: subteam.name });
+  }
+
+  for (const profile of team.profiles ?? []) {
+    const entry = people.get(profile.name);
+    if (!entry) continue;
+    entry.linkedin = profile.linkedin;
+    entry.interests = profile.interests;
   }
 
   const lastName = (name: string) => name.trim().split(/\s+/).at(-1) ?? name;

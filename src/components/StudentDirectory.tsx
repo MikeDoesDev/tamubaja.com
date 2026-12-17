@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useEffect, useMemo, useState } from "react";
 import { personSlug, type DirectoryPerson } from "@/lib/directory";
+import { LinkedInIcon } from "./SocialLinks";
 import { PersonPlaceholder } from "./PersonPlaceholder";
 
 const SELECT =
@@ -56,7 +57,7 @@ export function StudentDirectory({ people, subteams }: { people: DirectoryPerson
 
   const shown = people.filter((person) => {
     const q = query.trim().toLowerCase();
-    if (q && !`${person.name} ${person.major ?? ""} ${person.titles.join(" ")}`.toLowerCase().includes(q)) return false;
+    if (q && !`${person.name} ${person.major ?? ""} ${person.titles.join(" ")} ${person.interests.join(" ")}`.toLowerCase().includes(q)) return false;
     if (subteam && !person.subteams.includes(subteam) && !(subteam === "Leadership" && person.titles.length)) return false;
     if (major && person.major !== major) return false;
     if (year && person.classYear !== year) return false;
@@ -74,7 +75,7 @@ export function StudentDirectory({ people, subteams }: { people: DirectoryPerson
             type="search"
             value={query}
             onChange={(event) => setQuery(event.target.value)}
-            placeholder="Search by name, major, or role…"
+            placeholder="Search by name, major, or interest…"
             className="w-full rounded-sm border border-line bg-bg/70 px-4 py-3 text-sm text-ink placeholder:text-muted/60 transition-colors hover:border-muted/60 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/30"
           />
         </label>
@@ -144,7 +145,7 @@ export function StudentDirectory({ people, subteams }: { people: DirectoryPerson
               key={person.name}
               id={personSlug(person.name)}
               aria-current={focus === personSlug(person.name) ? "true" : undefined}
-              className={`group scroll-mt-28 overflow-hidden rounded-2xl border bg-panel transition-colors hover:border-accent/60 ${
+              className={`group scroll-mt-28 flex flex-col overflow-hidden rounded-2xl border bg-panel transition-colors hover:border-accent/60 ${
                 focus === personSlug(person.name) ? "border-accent ring-4 ring-accent/30" : "border-line"
               }`}
             >
@@ -166,7 +167,7 @@ export function StudentDirectory({ people, subteams }: { people: DirectoryPerson
                   </span>
                 )}
               </div>
-              <div className="p-4">
+              <div className="flex flex-1 flex-col p-4">
                 <p className="font-display text-xl font-extrabold uppercase leading-tight">{person.name}</p>
                 {person.major && <p className="mt-1 text-sm text-muted">{person.major}</p>}
                 {person.classYear && <p className="text-sm text-muted">Class of {person.classYear}</p>}
@@ -178,6 +179,23 @@ export function StudentDirectory({ people, subteams }: { people: DirectoryPerson
                       </span>
                     ))}
                   </p>
+                )}
+                {person.interests.length > 0 && (
+                  <p className="mt-3 text-xs leading-relaxed text-muted">
+                    <span className="block text-[10px] font-semibold uppercase tracking-[0.15em] text-accent">Interests</span>
+                    {person.interests.join(", ")}
+                  </p>
+                )}
+                {person.linkedin && (
+                  <a
+                    href={person.linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-auto inline-flex items-center gap-2 self-start pt-4 text-sm font-semibold text-accent underline-offset-4 hover:underline"
+                  >
+                    <span className="h-4 w-4 shrink-0">{LinkedInIcon}</span>
+                    LinkedIn<span className="sr-only">: {person.name}</span>
+                  </a>
                 )}
               </div>
             </li>

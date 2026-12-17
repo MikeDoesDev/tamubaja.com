@@ -250,6 +250,8 @@ export const teamSchema = z.object({
       }),
     )
     .min(1),
+  // Optional: LinkedIn and career interests for the student directory, matched to the roster by name.
+  profiles: z.array(z.object({ name: text, linkedin: httpUrl.optional(), interests: list(z.array(text)) })).nullish(),
 });
 
 export const developmentSchema = z.object({
