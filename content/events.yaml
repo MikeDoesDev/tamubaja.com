@@ -1,10 +1,18 @@
-# Recent events: shown on the home page, newest first (the 3 most recent appear).
+# Recent events: shown on the home page, newest first (the 4 most recent appear).
 # Add new events at the top. Dates are written YYYY-MM-DD.
 #   title: what happened, in a few words
 #   description: one or two sentences
 #   photo: optional, /images/events/<file>.jpg (upload to public/images/events)
 #   morePhotos: optional, up to 2 more photos shown beside the main one
 #   link: optional, the team's Instagram post or another page about it
+- title: Thanking our sponsors
+  date: 2026-12-16
+  description: We're thanking the companies behind the car on Instagram, starting with General Motors, Caterpillar, and U.S. Sprocket and Gear. We couldn't build it without you!
+  photo: /images/events/sponsor-thanks-gm.jpg
+  morePhotos:
+    - /images/events/sponsor-thanks-cat.jpg
+    - /images/events/sponsor-thanks-us-sprocket.jpg
+  link: https://www.instagram.com/tamubaja/
 - title: Crowdfunding hits $4,700
   date: 2026-12-12
   description: Thank you to everyone who has donated so far! There are still plenty of challenges left to unlock.
