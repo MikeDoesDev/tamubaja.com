@@ -82,6 +82,8 @@ if (car) {
     }
   }
 }
+requireFile("team.yaml", "leadsPhoto → photo", team?.leadsPhoto?.photo);
+for (const subteam of team?.subteams ?? []) requireFile("team.yaml", `${subteam.name} → photo`, subteam.photo);
 for (const lead of team?.leads ?? []) requireFile("team.yaml", `${lead.name} → photo`, lead.photo);
 for (const subteam of team?.subteams ?? []) {
   for (const person of [...subteam.leads, ...subteam.members]) {

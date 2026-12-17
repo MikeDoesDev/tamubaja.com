@@ -1,12 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ButtonLink } from "@/components/ButtonLink";
-import { PersonPlaceholder } from "@/components/PersonPlaceholder";
 import { PageHero } from "@/components/PageHero";
 import { Eyebrow, Section, SectionHeading } from "@/components/Section";
 import { SubteamExplorer } from "@/components/SubteamExplorer";
 import { getSite, getTeam } from "@/lib/content";
 import { directoryHref } from "@/lib/directory";
+import type { Lead } from "@/lib/schemas";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
@@ -16,12 +16,29 @@ export const metadata = pageMetadata({
   path: "/team",
 });
 
+function LeadList({ title, leads }: { title: string; leads: Lead[] }) {
+  return (
+    <div>
+      <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-muted">{title}</h3>
+      <ul className="mt-2 divide-y divide-line">
+        {leads.map((lead) => (
+          <li key={lead.name}>
+            <Link href={directoryHref({ person: lead.name })} className="group flex flex-wrap items-baseline justify-between gap-x-4 py-2.5">
+              <span className="font-display text-2xl font-extrabold uppercase leading-tight transition-colors group-hover:text-accent">{lead.name}</span>
+              <span className="text-sm text-accent">{lead.role}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export default function TeamPage() {
   const team = getTeam();
   const site = getSite();
-  // Leads who run a subteam appear on that subteam's tile; the rest (project manager, chief engineer) get their own cards.
-  const subteamLeadNames = new Set(team.subteams.flatMap((subteam) => subteam.leads.map((lead) => lead.name)));
-  const programLeads = team.leads.filter((lead) => !subteamLeadNames.has(lead.name));
+  const pictured = (team.leadsPhoto?.leftToRight ?? []).flatMap((name) => team.leads.filter((lead) => lead.name === name));
+  const notPictured = team.leads.filter((lead) => !pictured.includes(lead));
 
   return (
     <>
@@ -56,30 +73,23 @@ export default function TeamPage() {
         <Section id="leadership" className="bg-panel/40">
           <Eyebrow>Leadership</Eyebrow>
           <SectionHeading>Who runs the program</SectionHeading>
-          <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
-            {team.leads.map((lead) => {
-              const program = programLeads.some((p) => p.name === lead.name);
-              return (
-                <li key={lead.name} className={program ? "lg:col-span-3" : "lg:col-span-2"}>
-                  <Link
-                    href={directoryHref({ person: lead.name })}
-                    className={`flex h-full items-center gap-4 rounded-2xl border bg-panel p-4 transition-colors hover:border-accent hover:bg-panel-2 ${program ? "border-accent/50" : "border-line"}`}
-                  >
-                  <span className={`relative shrink-0 overflow-hidden rounded-full bg-[#101214] ${program ? "h-20 w-20" : "h-14 w-14"}`}>
-                    {lead.photo ? <Image src={lead.photo} alt="" fill sizes="80px" className="object-cover" /> : <PersonPlaceholder />}
-                  </span>
-                  <span className="min-w-0">
-                    <span className="block text-[11px] font-semibold uppercase tracking-[0.2em] text-accent">{lead.role}</span>
-                    <span className={`block font-display font-extrabold uppercase leading-tight ${program ? "text-3xl" : "text-xl"}`}>{lead.name}</span>
-                    <span className="block text-xs text-muted">
-                      {[lead.major, lead.classYear && `Class of ${lead.classYear}`].filter(Boolean).join(" · ")}
-                    </span>
-                  </span>
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
+          <div className={`mt-10 grid items-center gap-8 ${team.leadsPhoto ? "lg:grid-cols-[1.35fr_1fr] lg:gap-12" : ""}`}>
+            {team.leadsPhoto && (
+              <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-line">
+                <Image
+                  src={team.leadsPhoto.photo}
+                  alt={`From left to right: ${pictured.map((lead) => lead.name).join(", ")}`}
+                  fill
+                  sizes="(min-width: 1024px) 55vw, 100vw"
+                  className="object-cover"
+                />
+              </div>
+            )}
+            <div className="space-y-8">
+              {pictured.length > 0 && <LeadList title="From left to right" leads={pictured} />}
+              {notPictured.length > 0 && <LeadList title={pictured.length ? "Not pictured" : "Team leads"} leads={notPictured} />}
+            </div>
+          </div>
         </Section>
       )}
 

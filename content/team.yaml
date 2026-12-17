@@ -12,6 +12,7 @@
 #     photo: /images/team/jordan-smith.jpg
 #
 # subteams: each one is a tile that opens to show its leads and members.
+#   Add photo: /images/team/<subteam>.jpg (a wide group photo) to show it across the top of the tile.
 #   Members show name, major, and class year only (no subteam roles). Leads also show their role.
 #   Members only need a name; major, classYear, and photo are optional.
 #   Photos: upload a portrait JPG (4:5, like 800 x 1000, with space above the hair) to public/images/team/ and add photo: /images/team/first-last.jpg
@@ -19,6 +20,15 @@
 story:
   - Texas A&M Baja SAE grew out of the Texas A&M Racing Apprentices program as a development path for the university's Formula team. Since our first competition in Kansas in 2018, we've designed and built a new car every season.
   - The team is open to every major and class year. Engineers design, machine, and test real hardware; business members run sponsorships, finance, and media. Graduates leave with the kind of experience employers ask about in interviews.
+# leadsPhoto: the group photo under "Who runs the program". leftToRight must match names under leads exactly;
+#   any lead not listed there shows under "Not pictured".
+leadsPhoto:
+  photo: /images/team/leads-2026-27.jpg
+  leftToRight:
+    - Aaron Lerner
+    - Victor (Alex) Lugo
+    - Garrett Sugg
+    - Michael Coggins
 leads:
   - name: Victor (Alex) Lugo
     role: Project Manager

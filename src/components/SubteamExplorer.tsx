@@ -40,10 +40,22 @@ export function SubteamExplorer({ subteams }: { subteams: Subteam[] }) {
                 aria-expanded={isOpen}
                 aria-controls={`subteam-${slug(subteam.name)}`}
                 onClick={() => toggle(subteam.name)}
-                className={`group flex h-full w-full flex-col items-start rounded-2xl p-7 text-left transition-colors ${
+                className={`group flex h-full w-full flex-col items-start overflow-hidden rounded-2xl text-left transition-colors ${
                   isOpen ? "bg-maroon" : "border border-line bg-panel hover:bg-panel-2"
                 }`}
               >
+                {subteam.photo && (
+                  <span className="relative block aspect-[3/2] w-full overflow-hidden">
+                    <Image
+                      src={subteam.photo}
+                      alt=""
+                      fill
+                      sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                      className="object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transform-none"
+                    />
+                  </span>
+                )}
+                <span className="flex w-full flex-1 flex-col items-start p-7">
                 <span className="flex w-full items-center justify-between gap-4">
                   <span className="font-display text-4xl font-extrabold uppercase leading-none">{subteam.name}</span>
                   <span
@@ -56,7 +68,7 @@ export function SubteamExplorer({ subteams }: { subteams: Subteam[] }) {
                 <span className={`mt-1 text-sm ${isOpen ? "text-white/85" : "text-muted"}`}>{subteam.description}</span>
                 {subteam.leads.length > 0 && (
                   <span className={`mt-5 flex w-full items-center gap-3 border-t pt-4 ${isOpen ? "border-white/20" : "border-line"}`}>
-                    <span className="flex -space-x-2">
+                    <span className={subteam.photo ? "hidden" : "flex -space-x-2"}>
                       {subteam.leads.slice(0, 3).map((lead) => (
                         <span key={lead.name} className="relative h-10 w-10 overflow-hidden rounded-full border-2 border-panel bg-[#101214]">
                           {lead.photo ? <Image src={lead.photo} alt="" fill sizes="40px" className="object-cover" /> : <PersonPlaceholder />}
@@ -79,6 +91,7 @@ export function SubteamExplorer({ subteams }: { subteams: Subteam[] }) {
                     {count} {count === 1 ? "member" : "members"} · {isOpen ? "Hide" : "Meet them"}
                   </span>
                 )}
+                </span>
               </button>
             </li>
           );

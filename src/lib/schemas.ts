@@ -245,11 +245,15 @@ export const teamSchema = z.object({
         description: text,
         // Optional longer paragraph shown when the subteam is opened.
         details: text.optional(),
+        // Optional: a group photo of the subteam, shown across the top of its tile.
+        photo: publicPath.optional(),
         leads: list(z.array(memberSchema)),
         members: list(z.array(memberSchema)),
       }),
     )
     .min(1),
+  // Optional: group photo of the leads. Anyone in `leads` who isn't in leftToRight is listed as not pictured.
+  leadsPhoto: z.object({ photo: publicPath, leftToRight: z.array(text).min(1) }).nullish(),
   // Optional: LinkedIn and career interests for the student directory, matched to the roster by name.
   profiles: z.array(z.object({ name: text, linkedin: httpUrl.optional(), interests: list(z.array(text)) })).nullish(),
 });
