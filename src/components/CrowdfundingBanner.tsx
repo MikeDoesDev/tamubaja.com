@@ -34,13 +34,12 @@ export function CrowdfundingBanner({ drive }: { drive: Drive }) {
               <>Every milestone unlocked. Thank you, Aggies!</>
             )}
           </p>
-          <div className="mt-3 flex max-w-xl items-center gap-3">
-            <div className="flex-1">
-              <MilestoneBar raised={drive.raised} milestones={drive.milestones} size="sm" />
+          <div className="mt-4 max-w-xl">
+            <div className="mb-3 flex items-baseline justify-between gap-4">
+              <p className="font-display text-xl font-extrabold leading-none">{dollars(drive.raised)} raised</p>
+              <p className="text-sm leading-none text-white/70">Goal {dollars(goal)}</p>
             </div>
-            <p className="shrink-0 text-sm text-white/80">
-              {dollars(drive.raised)} of {dollars(goal)}
-            </p>
+            <MilestoneBar raised={drive.raised} milestones={drive.milestones} size="sm" />
           </div>
         </div>
         <span className="inline-flex shrink-0 items-center justify-center gap-2 self-start rounded-sm bg-white px-6 py-3 font-display text-lg font-bold uppercase tracking-wide text-maroon transition-colors group-hover:bg-white/90 md:self-center">

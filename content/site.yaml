@@ -86,6 +86,7 @@ giving:
     - 3123 TAMU
     - College Station, TX 77843
 # Crowdfunding drive at the top of the Donate section. Update `raised` as money comes in.
+# Add `link:` to a milestone once the challenge is done, to show a "See the post" link.
 crowdfunding:
   show: true
   title: Crowdfunding is live
@@ -104,6 +105,7 @@ crowdfunding:
     - amount: 3000
       challenge: 3 team members shave their heads
       highlight: true
+      link: https://www.instagram.com/p/Dg3bebyBoiY/
     - amount: 4000
       challenge: Team leads take on the BWW Blazin' Challenge
     - amount: 5000

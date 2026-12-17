@@ -72,6 +72,16 @@ export function Crowdfunding({ drive }: { drive: Drive }) {
                   </span>
                   <span className={`flex-1 ${m.highlight ? "font-semibold" : hit ? "text-ink" : "text-muted"}`}>
                     {m.challenge}
+                    {m.link && (
+                      <a
+                        href={m.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-1 block text-sm font-semibold underline underline-offset-4 hover:no-underline"
+                      >
+                        See the post<span className="sr-only">: {m.challenge}</span> →
+                      </a>
+                    )}
                   </span>
                   {hit && (
                     <span className="shrink-0 text-xs font-semibold uppercase tracking-wide">

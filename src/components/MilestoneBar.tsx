@@ -36,9 +36,10 @@ export function MilestoneBar({
         {sorted.map((m, i) => {
           const hit = raised >= m.amount;
           const last = i === sorted.length - 1;
-          // Labels sit centered under each tick; the last one right-aligns so it stays inside the bar.
-          // On phones, every other label is hidden so they don't collide (the highlight and goal always show).
-          const showAlways = m.highlight || last || i % 2 === 1;
+          // Labels sit centered under each tick. A label too close to the next one (like $500 beside $1K)
+          // is left off, and phones show every other label counting back from the goal, so none collide.
+          const crowded = !last && pos(sorted[i + 1].amount) - pos(m.amount) < 8;
+          const showAlways = (sorted.length - 1 - i) % 2 === 0;
           return (
             <div
               key={m.amount}
@@ -48,16 +49,18 @@ export function MilestoneBar({
             >
               <span
                 className={`absolute left-0 top-0 block ${dot} -translate-x-1/2 -translate-y-1/2 rounded-full border-2 ${
-                  hit ? "border-white bg-white" : m.highlight ? "border-white bg-maroon" : "border-white/60 bg-maroon"
+                  hit ? "border-maroon bg-white" : m.highlight ? "border-white bg-maroon" : "border-white/60 bg-maroon"
                 }`}
               />
-              <span
-                className={`absolute top-3 whitespace-nowrap text-[10px] font-semibold leading-none ${
-                  last ? "right-0" : "left-0 -translate-x-1/2"
-                } ${hit || m.highlight ? "text-white" : "text-white/60"} ${showAlways ? "" : "hidden sm:block"}`}
-              >
-                {short(m.amount)}
-              </span>
+              {!crowded && (
+                <span
+                  className={`absolute left-0 top-3 -translate-x-1/2 whitespace-nowrap text-[10px] font-semibold leading-none ${
+                    hit || m.highlight ? "text-white" : "text-white/60"
+                  } ${showAlways ? "" : "hidden sm:block"}`}
+                >
+                  {short(m.amount)}
+                </span>
+              )}
             </div>
           );
         })}

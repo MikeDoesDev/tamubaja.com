@@ -85,7 +85,7 @@ export const siteSchema = z.object({
       // Dollars raised so far. Update this as donations come in; the progress bar follows it.
       raised: z.coerce.number().min(0, "can't be negative"),
       milestones: z
-        .array(z.object({ amount: z.coerce.number().positive("must be more than 0"), challenge: text, highlight: yesNo.optional() }))
+        .array(z.object({ amount: z.coerce.number().positive("must be more than 0"), challenge: text, highlight: yesNo.optional(), link: httpUrl.optional() }))
         .min(1),
     })
     .optional(),
