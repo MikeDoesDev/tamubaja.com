@@ -5,6 +5,14 @@
 #   photo: optional, /images/events/<file>.jpg (upload to public/images/events)
 #   morePhotos: optional, up to 2 more photos shown beside the main one
 #   link: optional, the team's Instagram post or another page about it
+- title: Blue Bell factory tour
+  date: 2026-11-13
+  description: We toured the Blue Bell ice cream factory with Texas A&M's Formula SAE and Formula Electric teams, and brought the cars along. Thanks to Blue Bell for having us!
+  photo: /images/events/blue-bell-tour.jpg
+  morePhotos:
+    - /images/events/blue-bell-tour-2.jpg
+    - /images/events/blue-bell-tour-3.jpg
+  link: https://www.instagram.com/p/Df464xXn5HD/
 - title: Visit to Brazos Christian School
   date: 2026-10-27
   description: We brought the car to show the students up close. We're planning to come back.
