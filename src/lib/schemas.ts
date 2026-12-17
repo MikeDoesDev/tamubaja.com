@@ -281,6 +281,8 @@ export const eventsSchema = z.array(
     // Optional: up to two more photos, shown beside the main one.
     morePhotos: list(z.array(publicPath).max(2, "can show at most 2 more photos")),
     link: httpUrl.optional(),
+    // Optional: replaces the "Team event" label on the season timeline.
+    label: text.optional(),
   }),
 );
 

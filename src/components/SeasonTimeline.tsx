@@ -28,7 +28,7 @@ function Marker({ entry }: { entry: LogEntry }) {
 function Entry({ entry, days }: { entry: LogEntry; days: number | null }) {
   const label =
     entry.kind === "event"
-      ? "Team event"
+      ? (entry.label ?? "Team event")
       : entry.status === "done"
         ? "Milestone · done"
         : entry.status === "next"

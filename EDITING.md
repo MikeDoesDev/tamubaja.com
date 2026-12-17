@@ -75,7 +75,7 @@ Edit `content/events.yaml` and add a block at the **top**. The home page shows t
   link: https://www.instagram.com/p/XXXXXXXX/
 ```
 
-`photo`, `morePhotos` (up to 2) and `link` are optional. Upload photos to `public/images/events/` first.
+`photo`, `morePhotos` (up to 2) and `link` are optional. Add `label: Sponsor thank-you` to a sponsor post so the season timeline doesn't call it a "Team event". Upload photos to `public/images/events/` first.
 
 ## Update the current car or next season's milestones
 

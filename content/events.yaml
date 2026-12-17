@@ -5,17 +5,21 @@
 #   photo: optional, /images/events/<file>.jpg (upload to public/images/events)
 #   morePhotos: optional, up to 2 more photos shown beside the main one
 #   link: optional, the team's Instagram post or another page about it
+#   label: optional, replaces "Team event" on the season timeline (for example: Sponsor thank-you)
 - title: Thank you, U.S. Sprocket and Gear
+  label: Sponsor thank-you
   date: 2026-12-16
   description: A big thank you to U.S. Sprocket and Gear for their generous sponsorship. We couldn't build this car without them!
   photo: /images/events/sponsor-thanks-us-sprocket.jpg
   link: https://www.instagram.com/p/DhB1OnghGeE/
 - title: Thank you, Caterpillar
+  label: Sponsor thank-you
   date: 2026-12-16
   description: Thank you to CAT for their generous support. Our car wouldn't be possible without their partnership!
   photo: /images/events/sponsor-thanks-cat.jpg
   link: https://www.instagram.com/p/DhB1FoYh5TS/
 - title: Thank you, General Motors
+  label: Sponsor thank-you
   date: 2026-12-14
   description: Thank you to General Motors for their support. Our car wouldn't be possible without them!
   photo: /images/events/sponsor-thanks-gm.jpg
