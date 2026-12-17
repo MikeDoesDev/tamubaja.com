@@ -12,7 +12,8 @@
 #     photo: /images/team/jordan-smith.jpg
 #
 # subteams: each one is a tile that opens to show its leads and members.
-#   Add photo: /images/team/<subteam>.jpg (a wide group photo) to show it across the top of the tile.
+#   Add photo: /images/team/<subteam>.jpg (a wide group photo) to show it across the top of the tile,
+#   and leftToRight: (a list of names) to say who is in it. Names must match the roster exactly.
 #   Members show name, major, and class year only (no subteam roles). Leads also show their role.
 #   Members only need a name; major, classYear, and photo are optional.
 #   Photos: upload a portrait JPG (4:5, like 800 x 1000, with space above the hair) to public/images/team/ and add photo: /images/team/first-last.jpg
@@ -69,6 +70,12 @@ leads:
 subteams:
   - name: Chassis
     photo: /images/team/chassis-2026-27.jpg
+    leftToRight:
+      - Fabrizio Compean
+      - Madeline Holmes
+      - Aaron Lerner
+      - Owen Smith
+      - Braden Meuth
     description: Frame design, driver ergonomics, and safety.
     details: Chassis designs the frame and driver cell that keep the driver safe and the car stiff, plus the body panels and seat. Every tube is placed to pass safety inspection and survive the roughest courses.
     leads:
@@ -91,6 +98,7 @@ subteams:
       - name: Owen Smith
         major: Mechanical Engineering
         classYear: "2028"
+        photo: /images/team/owen-smith.jpg
       - name: Braden Meuth
         major: Biological & Agricultural Engineering
         classYear: "2029"

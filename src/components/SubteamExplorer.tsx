@@ -118,6 +118,11 @@ export function SubteamExplorer({ subteams }: { subteams: Subteam[] }) {
               <div className="max-w-3xl">
                 <h3 className="font-display text-4xl font-extrabold uppercase">{subteam.name}</h3>
                 {subteam.details && <p className="mt-3 text-lg text-muted">{subteam.details}</p>}
+                {subteam.photo && subteam.leftToRight && (
+                  <p className="mt-3 text-sm text-muted">
+                    <span className="font-semibold text-ink">In the photo, left to right:</span> {subteam.leftToRight.join(", ")}
+                  </p>
+                )}
               </div>
               <Link
                 href={directoryHref({ subteam: subteam.name })}

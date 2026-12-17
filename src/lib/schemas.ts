@@ -247,6 +247,8 @@ export const teamSchema = z.object({
         details: text.optional(),
         // Optional: a group photo of the subteam, shown across the top of its tile.
         photo: publicPath.optional(),
+        // Optional: who is in that photo, left to right.
+        leftToRight: z.array(text).min(1).optional(),
         leads: list(z.array(memberSchema)),
         members: list(z.array(memberSchema)),
       }),
