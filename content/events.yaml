@@ -5,6 +5,14 @@
 #   photo: optional, /images/events/<file>.jpg (upload to public/images/events)
 #   morePhotos: optional, up to 2 more photos shown beside the main one
 #   link: optional, the team's Instagram post or another page about it
+- title: Crowdfunding hits $4,700
+  date: 2026-12-12
+  description: Thank you to everyone who has donated so far! There are still plenty of challenges left to unlock.
+  link: https://www.instagram.com/p/Dg3rDlTCN1M/
+- title: Head-shaving challenge
+  date: 2026-12-10
+  description: Donors pushed our crowdfunding past $3,000, so teammates shaved their heads in the shop. Challenge done!
+  link: https://www.instagram.com/p/Dg3bebyBoiY/
 - title: Blue Bell factory tour
   date: 2026-11-13
   description: We toured the Blue Bell ice cream factory with Texas A&M's Formula SAE and Formula Electric teams, and brought the cars along. Thanks to Blue Bell for having us!
