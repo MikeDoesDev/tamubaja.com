@@ -104,7 +104,7 @@ buildSeason: 2026–27
 # milestones: the build timeline. Optional per milestone: phase (Design, Build, or Compete) and
 #   photo: /images/build/<file>.jpg once there's a picture from it.
 #   link: a post or page about the milestone (for example the team's Instagram post).
-#   sponsorNote: what sponsors get at that milestone (must match tiers.yaml).
+#   sponsorNote: what sponsors get at that milestone (must match tiers.yaml); kept for reference, not shown on the site.
 # Dates come from the team calendar; mark anything SAE or the team hasn't confirmed as tentative: true.
 milestones:
   - name: Initial design review 1

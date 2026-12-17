@@ -71,12 +71,6 @@ function Entry({ entry, days }: { entry: LogEntry; days: number | null }) {
             </a>
           )}
           <EventLinks links={entry.links} />
-          {entry.sponsorNote && (
-            <p className="mt-3 max-w-md rounded-lg border-l-4 border-maroon bg-maroon/25 px-3 py-2 text-xs leading-snug text-ink/90">
-              <span className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-ink/70">For sponsors</span>
-              {entry.sponsorNote}
-            </p>
-          )}
         </div>
       </div>
     </li>
@@ -104,7 +98,6 @@ export function SeasonTimeline({
   const done = steps.filter((entry) => entry.status === "done").length;
   const next = steps.find((entry) => entry.status === "next");
   const days = next ? daysUntil(next.date, today) : null;
-  const sponsorMoment = steps.find((entry) => entry.status !== "done" && entry.sponsorNote);
 
   const phases: { name: string; entries: LogEntry[] }[] = [];
   for (const entry of log) {
@@ -182,15 +175,6 @@ export function SeasonTimeline({
                 })}
             </ul>
           </div>
-
-          {sponsorMoment && (
-            <p className="mt-5 rounded-lg border-l-4 border-maroon bg-maroon/25 px-3 py-2 text-xs leading-snug text-ink/90">
-              <span className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-ink/70">
-                For sponsors · {sponsorMoment.name}, {short(sponsorMoment.date)}
-              </span>
-              {sponsorMoment.sponsorNote}
-            </p>
-          )}
         </div>
       </aside>
 

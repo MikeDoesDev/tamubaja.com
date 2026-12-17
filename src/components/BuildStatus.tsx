@@ -27,7 +27,6 @@ export function BuildStatus({
   const nextIndex = items.findIndex((item) => item.status === "next");
   const next = nextIndex >= 0 ? items[nextIndex] : undefined;
   const afterNext = nextIndex >= 0 ? items.slice(nextIndex + 1, nextIndex + 3) : [];
-  const sponsorMoment = items.find((item) => item.status !== "done" && item.sponsorNote);
   const days = next ? daysUntil(next.date, today) : null;
 
   const phases: { name: string; items: typeof items }[] = [];
@@ -100,15 +99,6 @@ export function BuildStatus({
                 ))}
               </ul>
             </div>
-          )}
-
-          {sponsorMoment && (
-            <p className="mt-auto rounded-lg border-l-4 border-maroon bg-maroon/25 px-3 py-2 text-xs leading-snug text-ink/90">
-              <span className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-ink/70">
-                For sponsors · {sponsorMoment.name}, {formatMilestoneDate(sponsorMoment.date).replace(/, \d{4}$/, "")}
-              </span>
-              {sponsorMoment.sponsorNote}
-            </p>
           )}
         </div>
       </div>
