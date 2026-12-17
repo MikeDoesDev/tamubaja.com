@@ -94,7 +94,7 @@ leads:
     linkedin: https://www.linkedin.com/in/jordan-smith
 ```
 
-For a photo, upload a square JPG to `public/images/team/` and add `photo: /images/team/jordan-smith.jpg`. Without a photo, their initials are shown.
+For a photo, upload a portrait JPG (4:5, like 800 x 1000, with space above the hair) to `public/images/team/` and add `photo: /images/team/jordan-smith.jpg`. Without a photo, their initials are shown.
 
 ## Turn the "under construction" banner on or off
 

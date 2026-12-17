@@ -13,7 +13,7 @@
 # subteams: each one is a tile that opens to show its leads and members.
 #   Members show name, major, and class year only (no subteam roles). Leads also show their role.
 #   Members only need a name; major, classYear, and photo are optional.
-#   Photos: upload a square JPG to public/images/team/ and add photo: /images/team/first-last.jpg
+#   Photos: upload a portrait JPG (4:5, like 800 x 1000, with space above the hair) to public/images/team/ and add photo: /images/team/first-last.jpg
 #   Without a photo, the person's initials are shown.
 story:
   - Texas A&M Baja SAE grew out of the Texas A&M Racing Apprentices program as a development path for the university's Formula team. Since our first competition in Kansas in 2018, we've designed and built a new car every season.
@@ -23,6 +23,7 @@ leads:
     role: Project Manager
     major: Mechanical Engineering
     classYear: "2028"
+    photo: /images/team/alex-lugo.jpg
   - name: Keaton Dassanayake
     role: Chief Engineer
     major: Mechanical Engineering
@@ -31,10 +32,12 @@ leads:
     role: Business Lead
     major: Computer Engineering
     classYear: "2028"
+    photo: /images/team/michael-coggins.jpg
   - name: Aaron Lerner
     role: Chassis Lead
     major: Mechanical Engineering
     classYear: "2028"
+    photo: /images/team/aaron-lerner.jpg
   - name: Rhett Schank
     role: Suspension Lead
     major: Manufacturing & Mechanical Engineering Technology
@@ -47,6 +50,7 @@ leads:
     role: Controls Lead
     major: Electrical Engineering
     classYear: "2028"
+    photo: /images/team/garrett-sugg.jpg
   - name: Rowan Cockrell
     role: Manufacturing Lead
     major: Manufacturing & Mechanical Engineering Technology
@@ -60,6 +64,7 @@ subteams:
         role: Chassis Lead
         major: Mechanical Engineering
         classYear: "2028"
+        photo: /images/team/aaron-lerner.jpg
     members:
       - name: Nicolas Ortiz Carrion
         major: Mechanical Engineering
@@ -155,6 +160,7 @@ subteams:
         role: Controls Lead
         major: Electrical Engineering
         classYear: "2028"
+        photo: /images/team/garrett-sugg.jpg
     members:
       - name: Josh Emmet
         major: Computer Engineering
@@ -212,6 +218,7 @@ subteams:
         role: Business Lead
         major: Computer Engineering
         classYear: "2028"
+        photo: /images/team/michael-coggins.jpg
       - name: Kyle Stanislaus
         role: Sponsor Relations Lead
         major: Industrial & Systems Engineering
