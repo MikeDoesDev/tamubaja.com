@@ -242,6 +242,11 @@ subteams:
         classYear: "2029"
         photo: /images/team/shiv-nair.jpg
   - name: Manufacturing
+    photo: /images/team/manufacturing-2026-27.jpg
+    leftToRight:
+      - Ashish Malhotra
+      - Madeline Holmes
+      - Hayden Kaiser
     description: Fabrication, machining, and welding.
     details: Manufacturing turns drawings into parts, in house and with industry partners, from tube bending and welding to gear hobbing and splining.
     leads:
