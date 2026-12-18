@@ -160,6 +160,13 @@ subteams:
         classYear: "2029"
         photo: /images/team/kevin-chen.jpg
   - name: Powertrain
+    photo: /images/team/powertrain-2026-27.jpg
+    leftToRight:
+      - Davi Araujo
+      - Prat Prakash
+      - Adam Rahrich
+      - Joseph Harb
+      - Grant Kester
     description: CVT, gearbox, axles, and driveline.
     details: Powertrain gets the engine's power to the ground through the CVT, a custom gearbox, axles, and the driveline, all designed and built in house.
     leads:
@@ -171,11 +178,14 @@ subteams:
       - name: Prat Prakash
         major: Mechanical Engineering
         classYear: "2029"
+        photo: /images/team/prat-prakash.jpg
       - name: Adam Rahrich
         major: Manufacturing & Mechanical Engineering Technology
+        photo: /images/team/adam-rahrich.jpg
       - name: Joseph Harb
         major: Mechanical Engineering
         classYear: "2029"
+        photo: /images/team/joseph-harb.jpg
       - name: Grant Kester
         major: Mechanical Engineering
         classYear: "2030"
@@ -191,6 +201,7 @@ subteams:
       - name: Davi Araujo
         major: Mechanical Engineering
         classYear: "2029"
+        photo: /images/team/davi-araujo.jpg
   - name: Controls
     description: Electronics, CVT control, sensors, and data.
     details: Controls builds the electronic CVT control system and the sensors and data acquisition the team uses to validate every design in the dirt.
