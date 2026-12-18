@@ -203,6 +203,15 @@ subteams:
         classYear: "2029"
         photo: /images/team/davi-araujo.jpg
   - name: Controls
+    photo: /images/team/controls-2026-27.jpg
+    leftToRight:
+      - Aibel Jomon
+      - Josh Emmet
+      - Vann Murray
+    backRow:
+      - Shiv Nair
+      - Garrett Sugg
+      - Angelo Reyes
     description: Electronics, CVT control, sensors, and data.
     details: Controls builds the electronic CVT control system and the sensors and data acquisition the team uses to validate every design in the dirt.
     leads:
@@ -215,18 +224,23 @@ subteams:
       - name: Josh Emmet
         major: Computer Engineering
         classYear: "2028"
+        photo: /images/team/josh-emmet.jpg
       - name: Aibel Jomon
         major: Mechanical Engineering
         classYear: "2029"
+        photo: /images/team/aibel-jomon.jpg
       - name: Angelo Reyes
         major: Electrical Engineering
         classYear: "2029"
+        photo: /images/team/angelo-reyes.jpg
       - name: Vann Murray
         major: Electrical Engineering
         classYear: "2029"
+        photo: /images/team/vann-murray.jpg
       - name: Shiv Nair
         major: Electrical Engineering
         classYear: "2029"
+        photo: /images/team/shiv-nair.jpg
   - name: Manufacturing
     description: Fabrication, machining, and welding.
     details: Manufacturing turns drawings into parts, in house and with industry partners, from tube bending and welding to gear hobbing and splining.
