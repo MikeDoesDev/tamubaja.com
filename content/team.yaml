@@ -283,6 +283,13 @@ subteams:
         classYear: "2030"
         photo: /images/team/hayden-kaiser.jpg
   - name: Business
+    photo: /images/team/business-2026-27.jpg
+    leftToRight:
+      - Ivanna Rueda
+      - Shriyans Muthyala
+      - Michael Coggins
+      - Cole Swank
+      - Grant Smith
     description: Sponsorships, finance, media, and outreach.
     details: Business keeps the car funded and the team visible. We bring in and look after sponsors, manage the budget, run our social channels and photography, and represent the team on campus and in industry.
     leads:
@@ -303,18 +310,22 @@ subteams:
       - name: Grant Smith
         major: Finance
         classYear: "2029"
+        photo: /images/team/grant-smith.jpg
       - name: Shriyans Muthyala
         major: Statistics
         classYear: "2030"
+        photo: /images/team/shriyans-muthyala.jpg
       - name: Brendan Kolody
         major: Business Administration
         classYear: "2030"
       - name: Cole Swank
         major: Mechanical Engineering
         classYear: "2029"
+        photo: /images/team/cole-swank.jpg
       - name: Ivanna Rueda
         major: Mechanical Engineering
         classYear: "2029"
+        photo: /images/team/ivanna-rueda.jpg
 # profiles: LinkedIn and career interests shown on each person's card in the student directory.
 #   From the team's bios form. Names must match the roster above exactly. Both fields are optional.
 profiles:
