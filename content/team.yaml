@@ -281,6 +281,7 @@ subteams:
       - name: Hayden Kaiser
         major: General Engineering
         classYear: "2030"
+        photo: /images/team/hayden-kaiser.jpg
   - name: Business
     description: Sponsorships, finance, media, and outreach.
     details: Business keeps the car funded and the team visible. We bring in and look after sponsors, manage the budget, run our social channels and photography, and represent the team on campus and in industry.
