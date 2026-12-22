@@ -49,11 +49,12 @@
   logo: /sponsors/gates.png
   url: https://www.gates.com
   show: true
+# Hidden: no longer a sponsor (business team, 2026-12-21).
 - name: AFCO Racing
   tier: inkind
   logo: /sponsors/afco.png
   url: https://www.afcoracing.com
-  show: true
+  show: false
 - name: KISSsoft
   tier: inkind
   logo: /sponsors/kisssoft.png
@@ -75,11 +76,12 @@
   url: https://primeweld.com
   show: true
   tile: dark
+# Hidden: no longer a sponsor (business team, 2026-12-21).
 - name: Tidal Power Services
   tier: silver
   logo: /sponsors/tidal-power.png
   url: https://tidalpowerservices.com
-  show: true
+  show: false
 # A&M approved the team's use of this logo (confirmed 2026-10-06).
 - name: Texas A&M Mechanical Engineering
   tier: silver
@@ -122,7 +124,7 @@
   url: https://www.tmstitanium.com
   show: true
 - name: U.S. Sprocket and Gear
-  tier: inkind
+  tier: diamond
   logo: /sponsors/us-gear-sprocket.png
   url: https://ussprocketandgear.com
   show: true
@@ -134,7 +136,7 @@
   tile: dark
 
 - name: GMN Bearing USA
-  tier: inkind
+  tier: gold
   logo: /sponsors/gmn-bearings.png
   url: https://www.gmnbt.com
   show: true
@@ -171,21 +173,23 @@
   logo: /sponsors/moteus.png
   url: https://mjbots.com
   show: true
+# Hidden: no longer a sponsor (business team, 2026-12-21).
 - name: Taylor Race Engineering
   tier: inkind
   logo: /sponsors/taylor-race.png
   url: https://www.taylor-race.com
-  show: true
+  show: false
 - name: RAMSIS by Humanetics
   tier: inkind
   logo: /sponsors/ramsis.png
   url: https://www.humanetics.com
   show: true
+# Hidden: no longer a sponsor (business team, 2026-12-21).
 - name: Action Machine
   tier: inkind
   logo: /sponsors/action-machine.png
   url: https://actionmachineinc.com
-  show: true
+  show: false
 # Hidden: Timken is still "in progress" in the sponsor tracker.
 - name: Timken
   tier: inkind
