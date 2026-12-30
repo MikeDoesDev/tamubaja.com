@@ -43,6 +43,7 @@ export function MemberRow({ member, subteam }: { member: Member; subteam: string
         </span>
         <span className="min-w-0 flex-1">
           <span className="block truncate font-display text-lg font-bold uppercase leading-tight">{member.name}</span>
+          {member.role && <span className="block truncate text-xs font-semibold text-accent">{member.role}</span>}
           {details(member) && <span className="block truncate text-xs text-muted">{details(member)}</span>}
         </span>
         <span aria-hidden="true" className="text-muted opacity-0 transition-opacity group-hover:opacity-100 group-hover:text-accent">

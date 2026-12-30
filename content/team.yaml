@@ -15,7 +15,8 @@
 #   Add photo: /images/team/<subteam>.jpg (a wide group photo) to show it across the top of the tile,
 #   and leftToRight: (a list of names) to say who is in it. Names must match the roster exactly.
 #   For a photo with two rows, leftToRight: is the front row; add backRow: for the back.
-#   Members show name, major, and class year only (no subteam roles). Leads also show their role.
+#   Members show name, major, and class year. Leads also show their role.
+#   Give a member a role: only when they led for part of the year, e.g. role: Media Lead, Fall 2026.
 #   Members only need a name; major, classYear, and photo are optional.
 #   Photos: upload a portrait JPG (4:5, like 800 x 1000, with space above the hair) to public/images/team/ and add photo: /images/team/first-last.jpg
 #   Without a photo, the person's initials are shown.
@@ -41,8 +42,13 @@ leads:
     role: Chief Engineer
     major: Mechanical Engineering
     classYear: "2028"
+  - name: Cole Swank
+    role: Business Lead, Spring 2027
+    major: Mechanical Engineering
+    classYear: "2029"
+    photo: /images/team/cole-swank.jpg
   - name: Michael Coggins
-    role: Business Lead
+    role: Business Lead, Fall 2026
     major: Computer Engineering
     classYear: "2028"
     photo: /images/team/michael-coggins.jpg
@@ -290,20 +296,24 @@ subteams:
     description: Sponsorships, finance, media, and outreach.
     details: Business keeps the car funded and the team visible. We bring in and look after sponsors, manage the budget, run our social channels and photography, and represent the team on campus and in industry.
     leads:
+      - name: Cole Swank
+        role: Business Lead, Spring 2027
+        major: Mechanical Engineering
+        classYear: "2029"
+        photo: /images/team/cole-swank.jpg
+    members:
       - name: Michael Coggins
-        role: Business Lead
+        role: Business Lead, Fall 2026
         major: Computer Engineering
         classYear: "2028"
         photo: /images/team/michael-coggins.jpg
-      - name: Kyle Stanislaus
-        role: Sponsor Relations Lead
-        major: Industrial & Systems Engineering
-        classYear: "2028"
       - name: Libby Tovar Camp
-        role: Creative Design Lead
+        role: Media Lead, Fall 2026
         major: Financial Planning
         classYear: "2026"
-    members:
+      - name: Kyle Stanislaus
+        major: Industrial & Systems Engineering
+        classYear: "2028"
       - name: Grant Smith
         major: Finance
         classYear: "2029"
@@ -315,10 +325,6 @@ subteams:
       - name: Brendan Kolody
         major: Business Administration
         classYear: "2030"
-      - name: Cole Swank
-        major: Mechanical Engineering
-        classYear: "2029"
-        photo: /images/team/cole-swank.jpg
       - name: Ivanna Rueda
         major: Mechanical Engineering
         classYear: "2029"

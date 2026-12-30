@@ -31,7 +31,7 @@ export function buildDirectory(team: Team): DirectoryPerson[] {
   for (const lead of team.leads) upsert(lead, { title: lead.role });
   for (const subteam of team.subteams) {
     for (const lead of subteam.leads) upsert(lead, { title: lead.role, subteam: subteam.name });
-    for (const member of subteam.members) upsert(member, { subteam: subteam.name });
+    for (const member of subteam.members) upsert(member, { title: member.role, subteam: subteam.name });
   }
 
   for (const profile of team.profiles ?? []) {
