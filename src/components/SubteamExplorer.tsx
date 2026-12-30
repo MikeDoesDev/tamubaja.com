@@ -5,6 +5,7 @@ import type { Subteam } from "@/lib/schemas";
 import Image from "next/image";
 import Link from "next/link";
 import { byLastName, directoryHref } from "@/lib/directory";
+import { FacePhoto } from "./FacePhoto";
 import { LeadCard, MemberRow } from "./MemberCard";
 import { PersonPlaceholder } from "./PersonPlaceholder";
 
@@ -78,7 +79,7 @@ export function SubteamExplorer({ subteams }: { subteams: Subteam[] }) {
                     <span className={subteam.photo ? "hidden" : "flex -space-x-2"}>
                       {subteam.leads.slice(0, 3).map((lead) => (
                         <span key={lead.name} className="relative h-10 w-10 overflow-hidden rounded-full border-2 border-panel bg-[#101214]">
-                          {lead.photo ? <Image src={lead.photo} alt="" fill sizes="40px" className="object-cover" /> : <PersonPlaceholder />}
+                          {lead.photo ? <FacePhoto src={lead.photo} frame="round" sizes="64px" /> : <PersonPlaceholder />}
                         </span>
                       ))}
                     </span>

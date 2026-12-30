@@ -1,9 +1,9 @@
 "use client";
 
-import Image from "next/image";
 import { useEffect, useMemo, useState } from "react";
 import { personSlug, type DirectoryPerson } from "@/lib/directory";
 import { LinkedInIcon } from "./SocialLinks";
+import { FacePhoto } from "./FacePhoto";
 import { PersonPlaceholder } from "./PersonPlaceholder";
 
 const SELECT =
@@ -149,14 +149,14 @@ export function StudentDirectory({ people, subteams }: { people: DirectoryPerson
                 focus === personSlug(person.name) ? "border-accent ring-4 ring-accent/30" : "border-line"
               }`}
             >
-              <div className="relative aspect-[4/5]">
+              <div className="relative aspect-[4/5] overflow-hidden">
                 {person.photo ? (
-                  <Image
+                  <FacePhoto
                     src={person.photo}
+                    frame="card"
                     alt={`Headshot of ${person.name}`}
-                    fill
-                    sizes="(min-width: 1280px) 20vw, (min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    sizes="(min-width: 1280px) 26vw, (min-width: 1024px) 33vw, (min-width: 640px) 43vw, 65vw"
+                    className="transition-transform duration-500 group-hover:scale-105"
                   />
                 ) : (
                   <PersonPlaceholder />

@@ -1,0 +1,49 @@
+import Image from "next/image";
+import { DEFAULT_FACE, FACES } from "@/lib/faces";
+
+// aspect: the frame's width / height. head: how much of the frame's height the head fills.
+const FRAMES = {
+  round: { aspect: 1, head: 0.86 },
+  card: { aspect: 4 / 5, head: 0.68 },
+} as const;
+
+const PHOTO_ASPECT = 4 / 5;
+const clamp = (value: number, min: number, max: number) => Math.min(max, Math.max(min, value));
+
+/** A 4:5 headshot zoomed and centered on the face. The parent must be positioned and hide its overflow. */
+export function FacePhoto({
+  src,
+  frame,
+  sizes,
+  alt = "",
+  className = "",
+}: {
+  src: string;
+  frame: keyof typeof FRAMES;
+  sizes: string;
+  alt?: string;
+  className?: string;
+}) {
+  const { aspect, head } = FRAMES[frame];
+  const [centerX, top, chin] = FACES[src] ?? DEFAULT_FACE;
+  // Photo size relative to the frame: 1 means as wide as the frame.
+  const width = Math.max(1, (head * 100 * PHOTO_ASPECT) / ((chin - top) * aspect));
+  const height = (width * aspect) / PHOTO_ASPECT;
+  // Center the face, but never slide the photo past its own edges.
+  const left = clamp(50 - width * centerX, 100 - width * 100, 0);
+  const offsetTop = clamp(50 - (height * (top + chin)) / 2, 100 - height * 100, 0);
+
+  return (
+    <span
+      className={`absolute block ${className}`}
+      style={{
+        width: `${(width * 100).toFixed(1)}%`,
+        height: `${(height * 100).toFixed(1)}%`,
+        left: `${left.toFixed(1)}%`,
+        top: `${offsetTop.toFixed(1)}%`,
+      }}
+    >
+      <Image src={src} alt={alt} fill sizes={sizes} className="object-cover" />
+    </span>
+  );
+}

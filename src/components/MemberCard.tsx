@@ -1,29 +1,10 @@
-import Image from "next/image";
 import Link from "next/link";
+import { FacePhoto } from "./FacePhoto";
 import { PersonPlaceholder } from "./PersonPlaceholder";
 import { directoryHref } from "@/lib/directory";
 import type { Member } from "@/lib/schemas";
 
 const details = (member: Member) => [member.major, member.classYear && `Class of ${member.classYear}`].filter(Boolean).join(" · ");
-
-const FACE_ZOOM = 1.35;
-
-/** Zooms a 4:5 headshot so the face fills its round frame. faceY is the middle of the face, in percent from the top. */
-function FacePhoto({ src, faceY = 40 }: { src: string; faceY?: number }) {
-  return (
-    <span
-      className="absolute aspect-[4/5]"
-      style={{
-        width: `${FACE_ZOOM * 100}%`,
-        left: `${50 - FACE_ZOOM * 50}%`,
-        // Never slide past the top edge of the photo.
-        top: `${Math.min(0, 50 - FACE_ZOOM * 1.25 * faceY)}%`,
-      }}
-    >
-      <Image src={src} alt="" fill sizes="96px" className="object-cover" />
-    </span>
-  );
-}
 
 /** A subteam lead: photo, name, role, major and year. Opens their card in the student directory. */
 export function LeadCard({ member, subteam }: { member: Member; subteam: string }) {
@@ -34,7 +15,7 @@ export function LeadCard({ member, subteam }: { member: Member; subteam: string 
         className="group flex items-center gap-4 rounded-2xl border border-accent/60 bg-panel p-4 transition-colors hover:border-accent hover:bg-panel-2"
       >
         <span className="relative h-20 w-20 shrink-0 overflow-hidden rounded-full bg-[#101214]">
-          {member.photo ? <FacePhoto src={member.photo} faceY={member.faceY} /> : <PersonPlaceholder />}
+          {member.photo ? <FacePhoto src={member.photo} frame="round" sizes="128px" /> : <PersonPlaceholder />}
         </span>
         <span className="min-w-0 flex-1">
           {member.role && <span className="block text-[11px] font-semibold uppercase tracking-[0.2em] text-accent">{member.role}</span>}
@@ -57,8 +38,8 @@ export function MemberRow({ member, subteam }: { member: Member; subteam: string
         href={directoryHref({ subteam, person: member.name })}
         className="group flex items-center gap-3 rounded-lg px-3 py-2.5 transition-colors hover:bg-panel-2"
       >
-        <span className="relative h-9 w-9 shrink-0 overflow-hidden rounded-full bg-[#101214]">
-          {member.photo ? <Image src={member.photo} alt="" fill sizes="36px" className="object-cover" /> : <PersonPlaceholder />}
+        <span className="relative h-11 w-11 shrink-0 overflow-hidden rounded-full bg-[#101214]">
+          {member.photo ? <FacePhoto src={member.photo} frame="round" sizes="80px" /> : <PersonPlaceholder />}
         </span>
         <span className="min-w-0 flex-1">
           <span className="block truncate font-display text-lg font-bold uppercase leading-tight">{member.name}</span>
