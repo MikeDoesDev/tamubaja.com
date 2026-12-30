@@ -162,7 +162,7 @@ export function StudentDirectory({ people, subteams }: { people: DirectoryPerson
                   <PersonPlaceholder />
                 )}
                 {person.titles.length > 0 && (
-                  <span className="absolute left-2 top-2 rounded-sm bg-bg/85 px-2 py-1 text-[10px] font-semibold uppercase tracking-[0.15em] text-accent">
+                  <span className="absolute bottom-2 left-2 rounded-sm bg-bg/85 px-2 py-1 text-[10px] font-semibold uppercase tracking-[0.15em] text-accent">
                     {person.titles[0]}
                   </span>
                 )}
