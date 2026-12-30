@@ -24,7 +24,7 @@ export const FACES: Readonly<Record<string, Face>> = {
   "/images/team/garrett-sugg.jpg": [50.2, 40, 23.1],
   "/images/team/gavin-ordway.jpg": [49.6, 40, 22.7],
   "/images/team/grant-smith.jpg": [49.9, 40.1, 22.8],
-  "/images/team/hayden-kaiser.jpg": [49.5, 25.2, 16.9],
+  "/images/team/hayden-kaiser.jpg": [50, 40, 23],
   "/images/team/ivanna-rueda.jpg": [50, 40, 22.9],
   "/images/team/joseph-harb.jpg": [50, 40, 22.9],
   "/images/team/josh-emmet.jpg": [50.1, 40, 23.1],
