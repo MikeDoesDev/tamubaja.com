@@ -4,7 +4,7 @@ import { useRef, useState } from "react";
 import type { Subteam } from "@/lib/schemas";
 import Image from "next/image";
 import Link from "next/link";
-import { directoryHref } from "@/lib/directory";
+import { byLastName, directoryHref } from "@/lib/directory";
 import { LeadCard, MemberRow } from "./MemberCard";
 import { PersonPlaceholder } from "./PersonPlaceholder";
 
@@ -157,7 +157,7 @@ export function SubteamExplorer({ subteams }: { subteams: Subteam[] }) {
                     Members · {subteam.members.length}
                   </p>
                   <ul className="mt-2 grid gap-x-2 sm:grid-cols-2">
-                    {subteam.members.map((member) => (
+                    {[...subteam.members].sort(byLastName).map((member) => (
                       <MemberRow key={member.name} member={member} subteam={subteam.name} />
                     ))}
                   </ul>

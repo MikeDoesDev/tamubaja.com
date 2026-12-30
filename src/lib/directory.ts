@@ -41,11 +41,14 @@ export function buildDirectory(team: Team): DirectoryPerson[] {
     entry.interests = profile.interests;
   }
 
-  const lastName = (name: string) => name.trim().split(/\s+/).at(-1) ?? name;
-  return [...people.values()].sort(
-    (a, b) => lastName(a.name).localeCompare(lastName(b.name)) || a.name.localeCompare(b.name),
-  );
+  return [...people.values()].sort(byLastName);
 }
+
+const lastName = (name: string) => name.trim().split(/\s+/).at(-1) ?? name;
+
+/** Alphabetical by last name, then full name. */
+export const byLastName = (a: { name: string }, b: { name: string }) =>
+  lastName(a.name).localeCompare(lastName(b.name)) || a.name.localeCompare(b.name);
 
 /** URL-safe id for a person, used as the directory card's anchor. */
 export const personSlug = (name: string) =>

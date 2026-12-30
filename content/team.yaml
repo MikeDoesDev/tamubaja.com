@@ -16,7 +16,9 @@
 #   and leftToRight: (a list of names) to say who is in it. Names must match the roster exactly.
 #   For a photo with two rows, leftToRight: is the front row; add backRow: for the back.
 #   Members show name, major, and class year. Leads also show their role.
-#   Give a member a role: only when they led for part of the year, e.g. role: Media Lead, Fall 2026.
+#   Give a member a role: only when they have a title, e.g. role: Media Lead, Fall 2026.
+#   Members are sorted by last name automatically, so their order here doesn't matter.
+#   For leads, faceY: centers the face in the round photo (middle of the face, in percent from the top, e.g. faceY: 43).
 #   Members only need a name; major, classYear, and photo are optional.
 #   Photos: upload a portrait JPG (4:5, like 800 x 1000, with space above the hair) to public/images/team/ and add photo: /images/team/first-last.jpg
 #   Without a photo, the person's initials are shown.
@@ -91,6 +93,7 @@ subteams:
         major: Mechanical Engineering
         classYear: "2028"
         photo: /images/team/aaron-lerner.jpg
+        faceY: 43
     members:
       - name: Nicolas Ortiz Carrion
         major: Mechanical Engineering
@@ -226,6 +229,7 @@ subteams:
         major: Electrical Engineering
         classYear: "2028"
         photo: /images/team/garrett-sugg.jpg
+        faceY: 43
     members:
       - name: Josh Emmet
         major: Computer Engineering
@@ -301,6 +305,7 @@ subteams:
         major: Mechanical Engineering
         classYear: "2029"
         photo: /images/team/cole-swank.jpg
+        faceY: 30
     members:
       - name: Michael Coggins
         role: Business Lead, Fall 2026
@@ -312,6 +317,7 @@ subteams:
         major: Financial Planning
         classYear: "2026"
       - name: Kyle Stanislaus
+        role: Sponsor Relations Lead
         major: Industrial & Systems Engineering
         classYear: "2028"
       - name: Grant Smith

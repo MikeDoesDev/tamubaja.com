@@ -222,6 +222,8 @@ const memberSchema = z.object({
   major: text.optional(),
   classYear: classYear.optional(),
   photo: publicPath.optional(),
+  // Optional: how far down the photo the middle of the face is, in percent. Centers the face in the round lead photo.
+  faceY: z.number().min(0).max(100).optional(),
 });
 
 export const teamSchema = z.object({
